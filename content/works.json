@@ -9,12 +9,12 @@
           "year": "2026",
           "band": "Spring",
           "position": "01",
-          "summary": "Seedlings, in rows, before they are anything.",
+          "summary": "Seedlings, still in rows.",
           "image": {
             "path": "media/04/0447cb4e9753084fe498327a2b47d4f9c26a8a4bafbf71b08fdc3bed28b97114.jpg",
             "alt": "Seedlings in a long bed."
           },
-          "body": "Seedlings, in rows, before they are anything.",
+          "body": "Seedlings, still in rows.",
           "status": "published"
         }
       },
@@ -26,12 +26,12 @@
           "year": "2026",
           "band": "Summer",
           "position": "02",
-          "summary": "The path is gravel so the border can spill.",
+          "summary": "The border along the gravel path.",
           "image": {
             "path": "media/47/47c215c790df8aa82a0a7fe23553d09237b9d00715ef60a2d97aedc259185902.jpg",
             "alt": "A flower border in summer."
           },
-          "body": "The path is gravel so the border can spill.",
+          "body": "The border along the gravel path.",
           "status": "published"
         }
       },
@@ -43,12 +43,12 @@
           "year": "2026",
           "band": "Autumn",
           "position": "03",
-          "summary": "What we leave standing, and what we cut.",
+          "summary": "What we leave standing, and what we cut back.",
           "image": {
             "path": "media/4f/4fbe10f904fae142ffe06c1208e5b87f0054379616f7599580db88c99b49979f.jpg",
             "alt": "Seed heads in an autumn bed."
           },
-          "body": "What we leave standing, and what we cut.",
+          "body": "What we leave standing, and what we cut back.",
           "status": "published"
         }
       },
@@ -60,12 +60,12 @@
           "year": "2026",
           "band": "Winter",
           "position": "04",
-          "summary": "Frost, and the beds waiting.",
+          "summary": "Frost on the empty beds.",
           "image": {
             "path": "media/ed/ed07c3ea20be9e2b684e41257f2421cbaa35d50bab898edcdfcc6273b46b958e.jpg",
             "alt": "Frost on bare beds."
           },
-          "body": "Frost, and the beds waiting.",
+          "body": "Frost on the empty beds.",
           "status": "published"
         }
       }
