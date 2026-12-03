@@ -1,0 +1,18 @@
+{
+  "collections": {
+    "posts": [
+      {
+        "id": "flower",
+        "values": {
+          "title": "In flower",
+          "slug": "in-flower",
+          "published_at": "2026-12-03T09:00:00Z",
+          "section": "Garden",
+          "summary": "Hellebores under the wall, and the winter iris by the gate.",
+          "body": "December is not empty. The hellebores are under the north wall, low and green, with the first flowers the colour of cream.\n\nThe winter iris by the gate is out. It lasts a few days and then another stem comes. If you walk the lane, that is the thing you can see from the gate without coming in.",
+          "status": "published"
+        }
+      }
+    ]
+  }
+}

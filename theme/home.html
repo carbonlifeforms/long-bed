@@ -1,0 +1,23 @@
+{{ $home := .Site.Plugins.front.home }}
+{{ $works := .Site.Plugins.works.works }}
+{{ $posts := .Site.Plugins.posts.posts }}
+<section class="beds">
+  <header>
+    <h1>{{ $home.name }}</h1>
+    <p>{{ $home.line }}</p>
+  </header>
+  {{ range $posts }}
+  <p class="flower"><a href="{{ .url }}">{{ .title }}.</a> {{ .summary }}</p>
+  {{ end }}
+  <ol>
+    {{ range $works }}
+    <li>
+      <a href="{{ .url }}">
+        {{ with .image }}<img src="{{ .url }}" alt="{{ .alt }}">{{ end }}
+        <span class="g">{{ .band }}</span>
+        <span class="t">{{ .title }}</span>
+      </a>
+    </li>
+    {{ end }}
+  </ol>
+</section>
